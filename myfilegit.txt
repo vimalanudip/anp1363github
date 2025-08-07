@@ -3,3 +3,6 @@ now file is untraced untill we added them to git
 git addfile we added the file but it is not saved it is in stage
 from stage we commit the file and it is now added to the repository 
 git status it gives us the changes in the file 
+
+git commit -m ""
+git commit -a -m ""
